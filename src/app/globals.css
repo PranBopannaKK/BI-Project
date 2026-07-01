@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans antialiased text-gray-900 bg-[#F8FAFC] dark:bg-dark-bg dark:text-gray-100 transition-colors duration-300;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply px-6 py-2.5 rounded-xl font-bold uppercase tracking-widest text-[11px] transition-all duration-300 active:scale-95;
+  }
+  
+  .btn-primary {
+    @apply bg-primary-600 text-white shadow-lg shadow-primary-500/20 hover:bg-primary-700 hover:shadow-primary-500/30;
+  }
+
+  .input {
+    @apply w-full px-4 py-2.5 bg-gray-50 dark:bg-dark-bg border border-gray-100 dark:border-dark-border rounded-xl text-sm font-medium outline-none focus:ring-2 focus:ring-primary-500/20 transition-all;
+  }
+
+  .card {
+    @apply bg-white dark:bg-dark-card border border-gray-100 dark:border-dark-border rounded-3xl shadow-soft;
+  }
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-200 dark:bg-dark-border rounded-full hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors;
+}
+
+/* NProgress Style Customization */
+#nprogress .bar {
+  @apply bg-primary-600 !important;
+}
+
+#nprogress .peg {
+  @apply shadow-[0_0_10px_#6366f1,0_0_5px_#6366f1] !important;
+}
